@@ -2,15 +2,24 @@
 # 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
+
 https://wp.kayyw.com/f/QLjxcA/zhiqiangtv.txt
+https://chuxinya.top/f/krEnh5/guowai.txt
+https://ikds.cn/api/list.php?src=default&d=pc-07fede3b-9131-4068-a915-3fd7ecf045a7&t=1796256000&s=5b0bde6e740ae5cc3e9fa36d953b5e39
 https://gh-proxy.org/https://raw.githubusercontent.com/807080747/zv/refs/heads/main/sese.txt
-https://live.iptv-free.com/iptv/languages/eng.m3u
-http://iptv.4666888.xyz/FYTV.txt
 https://wget.la/https://raw.githubusercontent.com/807080747/zv/refs/heads/main/suale.txt
 https://wget.la/https://github.com/fafa002/yf2025/blob/main/yiyifafa.txt
 https://wp.kayyw.com/f/8Jbaul/QQ%E7%BE%A41104216934.txt
 https://chuxinya.top/f/1r2Wuq/dszb.txt
-
+https://guovin.github.io/iptv-api/result.m3u
+https://ds65.tv1288.xyz/
+http://8.138.7.223/tv/gitv.php
+https://wget.la/https://raw.githubusercontent.com/cyh92/live/refs/heads/main/source/migu.m3u
+https://gh-proxy.org/https://raw.githubusercontent.com/807080747/zv/refs/heads/main/sese.txt
+https://pan.vma.cc/pan/down.php/350735607a786faaaa69aa5bbe3a3078.txt
+http://1.94.31.214/live/live9/dgtv.txt
+https://pan.ymxx.net/f/R3oiP/zbtv30.txt
+https://cnb.cool/fgvss/dszb1/-/git/raw/main/zbtv30.txt
 
 
 [WHITELIST]
