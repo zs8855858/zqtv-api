@@ -4,15 +4,43 @@
 # This is the whitelist for interfaces. Interfaces in the whitelist will not be speed tested and will always be kept at the top of the results;
 # Filling in the channel name will directly retain the record to the final result of the channel, such as: CCTV-1, interface address;
 # If the channel name is not filled in, the address will be added to the results of all channels, with multiple records entered on new lines.
+翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
+翡翠台,http://cc.123.rr.kg/163189/fct
+翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
+翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv                                     
+天映频道(马来西亚),https://cdn3.indevs.in/stream/live/typd/
+天映经典,https://cdn3.indevs.in/stream/live/ccm/
+凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+TVB电影,https://play-drm.aliiptv.com/live/tvbgft.m3u8?verify=1796130010-GXQCvilJPmjdOHVCNXfssI2MRbQIkS08hf-ha6fmAfo
+华数经典电影,http://ipv4.v1.msen.site:8000/rtp/235.254.199.99:7980
 华数经典电影,http://120.237.39.10:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&down=1
 华数经典电影,http://120.196.235.42:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
 华数经典电影,http://120.196.235.42:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
 华数经典电影,http://120.198.95.220:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&down=1
 华数经典电影,http://120.196.235.42:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
-华数经典电影,http://120.238.85.131:9901/tsfile/live/1019_1.m3u8$!
-天映频道(马来西亚),https://cdn3.indevs.in/stream/live/typd/
+华数经典电影,http://120.238.85.131:9901/tsfile/live/1019_1.m3u8
+龙华电影,https://8.fast.hidns.vip/163189/lhdy
+龙华经典,https://8.fast.hidns.vip/163189/lhjd
+重温经典,https://168.sryze.cc/163189/cwjd
+重温经典,http://cc.123.rr.kg/163189/cwjd
+重温经典,https://alicdn-gehua-live.5gtv.com.cn/live/CBN_XP_cwjdHD.m3u8?sourcenet=GEHUA&nonstr=bdfb4ab2-a850-4ed5-9db2-97373f2344dc&sign=451b4bace188af061fca4f8c03106865&t=1&term=1795794815547&timestamp=1795791215547&v=206&auth_key=1795791215-0-0-c578e368b91c91178e20de010f369113
+CHC家庭影院,http://120.238.94.82:9901/tsfile/live/1052_1.m3u8 
+CHC影迷电影,https://play-drm.aliiptv.com/live/chchd.m3u8?verify=1796130385-eij7lYLQEqM55BXT-BIiss1J_zAQDIf6oSoPFSd5T7U
+CHC动作电影,https://play-drm.aliiptv.com/live/chcaction.m3u8?verify=1796130592-tHMgbcF8gbA1WAvFst-xWGFDytTeCLeQ1RLH-NbeEMQ
+CHC家庭影院,https://play-drm.aliiptv.com/live/CHCHomeTheater.m3u8?verify=1796130710-CbSlkNTMOKmKGHl0fUSW6Y7zwkQZMAjQXqn5KObI0cQ
+HBOfamily,https://play-drm.aliiptv.com/live/HBOfamilyHD.m3u8?verify=1796131494-OUyw4Z8hzRQbVax73GmkW3spiPq25SeLuFwXKMWiumg
+HBO HD,https://play-drm.aliiptv.com/live/HBOHD.m3u8?verify=1796131403-kAhslPo6F_wsRBUuhRH46p-jFDZvLcpuwVbgrcWnKoY
+HBOHits,https://play-drm.aliiptv.com/live/HBOHitsHD.m3u8?verify=1796131917-r3hGY101RjNo81VyLhNFrqOEAZG7Zj7jd0ElGbL9Oq0
+HBOSignature,https://play-drm.aliiptv.com/live/HBOSignature.m3u8?verify=1796131951-rK3XG221c1d9YZPhPwUaKKgTeEHdy4VNAKx8DUUljTY
+EBC東森電影,https://play-drm.aliiptv.com/live/dsdy.m3u8?verify=1796132037-akh3SI4uvEZuHtMBNzqWbcIjnmWNrl2KY_2oAaglt4A
+HAOLAIWU,https://play-drm.aliiptv.com/live/HAOLAIWU.m3u8?verify=1796132025-FrTda_m2dbh9G5wV_x8Bo3pyixEsMZav6pzX1xVNpjc
+EBCYOYO,https://play-drm.aliiptv.com/live/dsyy.m3u8?verify=1796132075-i6CJ7ptcQHiBRZZsNw3cRTRsJbsAoOuf7FdX8-7oSnY
+广东珠江,https://play-drm.aliiptv.com/live/gdzj.m3u8?verify=1796133207-Uxex-Q3RPS1I9iqml7QMOLFwQRg8dFMwgTH66pJ2F0U
+广东珠江,https://2.fast.hidns.vip/163189/gdzj
+广东珠江频道,http://mg.cttv.vip/639731952
+广东新闻广播,http://45.192.97.170:8880/play/1408.m3u8
 粤喜TV,http://120.198.86.251:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
-
 
 
 [KEYWORDS]
